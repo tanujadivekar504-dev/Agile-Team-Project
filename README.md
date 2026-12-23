@@ -3,9 +3,8 @@ Mini project for Agile practicle
 ## Project Description
 This project is developed as part of an Agile praticle assignment to understand team collaboration and version control.
 ## Team Members
--Student A
--Student B
--Student C
+-Tanuja Divekar
+-Sanika Ghorpade
 ## Tools Used
 -GitHub
 -Agile Board
